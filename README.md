@@ -14,8 +14,8 @@ The high-level design summarized here is still an area that requires human decis
 I believe this is not yet achievable even with recently popular tools such as Claude Code.
 	
 The following sample code is prepared for beginners who cannot yet conceptualize how to use an LLM API.
-![image.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/4050042/42720c58-84c5-4e26-8187-c2174cd00cb2.png)
-	
+![image](docs/images/image1.png)
+
 Up to line 18, the code defines which AI model in which Azure tenant the request will be sent to.
 Line 21 contains the prompt sent to the AI. It is the minimum code required to ask a question.
 Line 29 defines the error message displayed when an exception occurs.
